@@ -3,7 +3,7 @@
   "name": "io.github.enhance-labs-builds/enhance",
   "title": "Enhance",
   "description": "Design, edit, review and publish interactive product canvases with your agent.",
-  "version": "1.0.184",
+  "version": "1.0.186",
   "websiteUrl": "https://enhancelabs.ai",
   "repository": {
     "url": "https://github.com/enhance-labs-builds/enhance-plugin",
@@ -12,8 +12,8 @@
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/enhance-labs-builds/enhance-plugin/releases/download/plugin-v1.0.184/enhance.mcpb",
-      "fileSha256": "627bd8e271288aba795ddb19be1cbbee944cc394843f6167fd9c7c1a23f28293",
+      "identifier": "https://github.com/enhance-labs-builds/enhance-plugin/releases/download/plugin-v1.0.186/enhance.mcpb",
+      "fileSha256": "0ca97bcf6b8b338c68602b8142d7566ef7be3a836dc79701ffb207916b905641",
       "transport": {
         "type": "stdio"
       }
