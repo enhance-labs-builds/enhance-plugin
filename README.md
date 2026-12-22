@@ -1,5 +1,7 @@
 # Enhance for agents
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-enhance-labs-builds-enhance-plugin-8aab6270/badge.svg)](https://www.tensorblock.co/mcp/servers/github-enhance-labs-builds-enhance-plugin-8aab6270)
+
 Enhance gives Claude Code, Codex, Cursor and agents run through Conductor a shared visual canvas for product design, feedback and interactive prototypes.
 
 This repository is the **stable** channel. Its catalogue name is `enhance` and its exact plugin version is `1.0.186`.
